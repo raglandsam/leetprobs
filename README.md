@@ -31,6 +31,7 @@ A catalogue of leetcode problems i've solved .
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/raglandsam/leetprobs/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/raglandsam/leetprobs/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/raglandsam/leetprobs/tree/master/2462-total-cost-to-hire-k-workers) |
+| [3884-first-matching-character-from-both-ends](https://github.com/raglandsam/leetprobs/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A catalogue of leetcode problems i've solved .
 | [2129-capitalize-the-title](https://github.com/raglandsam/leetprobs/tree/master/2129-capitalize-the-title) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/raglandsam/leetprobs/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2390-removing-stars-from-a-string](https://github.com/raglandsam/leetprobs/tree/master/2390-removing-stars-from-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/raglandsam/leetprobs/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
